@@ -1,0 +1,213 @@
+Filetype: IR signals file
+Version: 1
+#
+name: PROGRAM_2CH_STEREO
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: C0 00 00 00
+#
+name: PROGRAM_MOVIE_STANDARD
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FE 00 00 00
+#
+name: PROGRAM_7CH_STEREO
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: FF 00 00 00
+#
+name: MAIN_VOLUME_MUTE_OFF
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: A3 00 00 00
+#
+name: MAIN_VOLUME_MUTE_ON
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: A2 00 00 00
+#
+name: MAIN_POWER_POWER_ON
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7E 00 00 00
+#
+name: MAIN_POWER_STANDBY
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 7F 00 00 00
+#
+name: MAIN_MEMORY_SCENE1
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 00 7F 00 00
+#
+name: MAIN_MEMORY_SCENE2
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 03 7C 00 00
+#
+name: MAIN_MEMORY_SCENE3
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 06 79 00 00
+#
+name: MAIN_MEMORY_SCENE4
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 09 76 00 00
+#
+name: PROGRAM_MOVIE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 88 00 00 00
+#
+name: PROGRAM_MUSIC
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 89 00 00 00
+#
+name: PROGRAM_PURE_DIRECT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DD 00 00 00
+#
+name: PROGRAM_STRAIGHT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 56 00 00 00
+#
+name: MAIN_VOLUME_MUTE
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1C 00 00 00
+#
+name: MAIN_VOLUME_VOLUME-
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1B 00 00 00
+#
+name: MAIN_VOLUME_VOLUME+
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 1A 00 00 00
+#
+name: MAIN_MENU_DOWN
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9C 00 00 00
+#
+name: MAIN_MENU_ENTER
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: DE 00 00 00
+#
+name: MAIN_MENU_LEFT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9F 00 00 00
+#
+name: MAIN_MENU_ON_SCREEN
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 84 00 00 00
+#
+name: MAIN_MENU_RETURN
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: AA 00 00 00
+#
+name: MAIN_MENU_RIGHT
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9E 00 00 00
+#
+name: MAIN_MENU_UP
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 9D 00 00 00
+#
+name: MAIN_POWER_POWER_ON_STANDBY
+type: parsed
+protocol: NEC
+address: 7E 00 00 00
+command: 2A 00 00 00
+#
+name: MAIN_POWER_SLEEP
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 30 00 00 00
+#
+name: MAIN_INPUT_INPUT-
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 23 5C 00 00
+#
+name: MAIN_INPUT_INPUT+
+type: parsed
+protocol: NECext
+address: 7A 85 00 00
+command: 1F 60 00 00
+#
+name: MAIN_INPUT_TUNER
+type: parsed
+protocol: NEC
+address: 7A 00 00 00
+command: 16 00 00 00
+#
+name: MAIN_INPUT_USB
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 72 0D 00 00
+#
+name: MAIN_OPERATION_PRESET-
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5E 21 00 00
+#
+name: MAIN_OPERATION_PRESET+
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 5B 24 00 00
+#
+name: MAIN_OPERATION_TUNING-
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 64 1B 00 00
+#
+name: MAIN_OPERATION_TUNING+
+type: parsed
+protocol: NECext
+address: 7F 01 00 00
+command: 61 1E 00 00
+#
